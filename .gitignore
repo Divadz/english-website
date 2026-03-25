@@ -1,0 +1,27 @@
+# Configuration locale
+config.local.php
+.env
+
+# Logs
+*.log
+logs/
+
+# Dépendances (si ajoutées plus tard)
+/vendor/
+/node_modules/
+
+# Éditeurs
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# PHP cache
+*.cache

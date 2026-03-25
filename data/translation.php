@@ -1,0 +1,123 @@
+<?php
+$translation_questions = [
+    [
+        'french'      => 'J\'ai un chat et un chien.',
+        'choices'     => ['I has a cat and a dog.', 'I have a cat and a dog.', 'I have cat and dog.', 'I am a cat and a dog.'],
+        'answer'      => 1,
+        'explanation' => '"I have" → j\'ai. Les articles "a" sont obligatoires en anglais.',
+    ],
+    [
+        'french'      => 'Elle va à l\'école en bus.',
+        'choices'     => ['She go to school by bus.', 'She goes to school by bus.', 'She goes to the school by the bus.', 'She is go to school by bus.'],
+        'answer'      => 1,
+        'explanation' => '"She goes" (présent simple, -s). "By bus" → sans article.',
+    ],
+    [
+        'french'      => 'Nous aimons jouer au football.',
+        'choices'     => ['We like play football.', 'We likes to play football.', 'We like playing football.', 'We are like playing football.'],
+        'answer'      => 2,
+        'explanation' => '"Like + -ing" → aimer faire quelque chose.',
+    ],
+    [
+        'french'      => 'Il n\'a pas de frère.',
+        'choices'     => ['He don\'t have a brother.', 'He doesn\'t has a brother.', 'He doesn\'t have a brother.', 'He not have brother.'],
+        'answer'      => 2,
+        'explanation' => 'Négatif avec "he" → "doesn\'t have" (sans -s après doesn\'t).',
+    ],
+    [
+        'french'      => 'Hier, j\'ai mangé une pizza.',
+        'choices'     => ['Yesterday, I eat a pizza.', 'Yesterday, I eated a pizza.', 'Yesterday, I ate a pizza.', 'Yesterday, I have eaten a pizza.'],
+        'answer'      => 2,
+        'explanation' => '"Eat" est irrégulier → passé simple : "ate".',
+    ],
+    [
+        'french'      => 'Est-ce qu\'elle parle anglais ?',
+        'choices'     => ['Is she speak English?', 'Do she speaks English?', 'Does she speak English?', 'Does she speaks English?'],
+        'answer'      => 2,
+        'explanation' => 'Question au présent simple avec "she" → "Does she speak...?" (infinitif sans -s).',
+    ],
+    [
+        'french'      => 'Nous sommes en train de regarder un film.',
+        'choices'     => ['We watch a film.', 'We are watching a film.', 'We watching a film.', 'We are watch a film.'],
+        'answer'      => 1,
+        'explanation' => 'Action en cours → présent continu : "are watching".',
+    ],
+    [
+        'french'      => 'Mon frère est plus grand que moi.',
+        'choices'     => ['My brother is more tall than me.', 'My brother is taller than me.', 'My brother is tallest than me.', 'My brother is tall than me.'],
+        'answer'      => 1,
+        'explanation' => 'Comparatif d\'un adjectif court → adjectif + -er : "taller than".',
+    ],
+    [
+        'french'      => 'Tu dois faire tes devoirs maintenant.',
+        'choices'     => ['You can do your homework now.', 'You must to do your homework now.', 'You must do your homework now.', 'You should to do your homework now.'],
+        'answer'      => 2,
+        'explanation' => '"Must" exprime l\'obligation. Pas de "to" après les modaux.',
+    ],
+    [
+        'french'      => 'Il y a deux chats dans le jardin.',
+        'choices'     => ['There is two cats in the garden.', 'There are two cats in the garden.', 'It is two cats in the garden.', 'They are two cats in garden.'],
+        'answer'      => 1,
+        'explanation' => '"There are" s\'utilise avec les noms pluriels.',
+    ],
+    [
+        'french'      => 'Je suis née en juillet.',
+        'choices'     => ['I was born in July.', 'I was born on July.', 'I was born at July.', 'I am born in July.'],
+        'answer'      => 0,
+        'explanation' => '"Born in" + mois. Passé → "was born".',
+    ],
+    [
+        'french'      => 'Elle n\'est jamais allée à New York.',
+        'choices'     => ['She never went to New York.', 'She has never gone to New York.', 'She has never went to New York.', 'She never has gone to New York.'],
+        'answer'      => 1,
+        'explanation' => 'Expérience de vie → present perfect : "has never gone".',
+    ],
+    [
+        'french'      => 'Ils jouaient au football quand il a commencé à pleuvoir.',
+        'choices'     => ['They played football when it started to rain.', 'They were playing football when it started to rain.', 'They are playing football when it rained.', 'They play football when it starts to rain.'],
+        'answer'      => 1,
+        'explanation' => 'Action en cours interrompue → passé continu + passé simple.',
+    ],
+    [
+        'french'      => 'Quelle est ta couleur préférée ?',
+        'choices'     => ['What is your preferring colour?', 'What is your favourite colour?', 'What is your favourite color is?', 'Which is your favourite colour?'],
+        'answer'      => 1,
+        'explanation' => '"What is your favourite...?" → quelle est ta... préféré(e) ?',
+    ],
+    [
+        'french'      => 'Je vais aller à Paris la semaine prochaine. (plan décidé)',
+        'choices'     => ['I will go to Paris next week.', 'I am going to Paris next week.', 'I am going to go to Paris next week.', 'I go to Paris next week.'],
+        'answer'      => 2,
+        'explanation' => '"Be going to" + infinitif pour un plan déjà prévu.',
+    ],
+    [
+        'french'      => 'C\'est le livre le plus intéressant que j\'aie jamais lu.',
+        'choices'     => ['It is the more interesting book I ever read.', 'It is the most interesting book I have ever read.', 'It is most interesting book I ever read.', 'It is the most interested book I have ever read.'],
+        'answer'      => 1,
+        'explanation' => 'Superlatif → "the most interesting". Present perfect → "I have ever read".',
+    ],
+    [
+        'french'      => 'Combien coûte ce pull ?',
+        'choices'     => ['How much does this jumper cost?', 'How many does this jumper cost?', 'How much is cost this jumper?', 'What does this jumper cost?'],
+        'answer'      => 0,
+        'explanation' => '"How much does...cost?" → pour demander le prix.',
+    ],
+    [
+        'french'      => 'Il devrait se coucher plus tôt.',
+        'choices'     => ['He must go to bed earlier.', 'He would go to bed earlier.', 'He should go to bed earlier.', 'He can go to bed earlier.'],
+        'answer'      => 2,
+        'explanation' => '"Should" → conseil. "Go to bed" → se coucher.',
+    ],
+    [
+        'french'      => 'Depuis combien de temps apprends-tu l\'anglais ?',
+        'choices'     => ['Since how long do you learn English?', 'How long are you learning English?', 'How long have you been learning English?', 'For how long do you learn English?'],
+        'answer'      => 2,
+        'explanation' => '"How long have you been...?" → durée d\'une action commencée dans le passé.',
+    ],
+    [
+        'french'      => 'La tour Eiffel a été construite en 1889.',
+        'choices'     => ['The Eiffel Tower was built in 1889.', 'The Eiffel Tower built in 1889.', 'The Eiffel Tower is built in 1889.', 'The Eiffel Tower has been built in 1889.'],
+        'answer'      => 0,
+        'explanation' => 'Passif au passé → "was built".',
+    ],
+];
